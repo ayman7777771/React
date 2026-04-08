@@ -1,0 +1,12 @@
+.liste,
+.liste td,
+.liste th {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+.liste {
+  border-collapse: collapse;
+  width: 80%;
+}

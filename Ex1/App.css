@@ -1,0 +1,9 @@
+.boite {
+  text-align: center;
+  width: 250px;
+  padding: 5px;
+  border: 1px solid gray;
+}
+.boite img {
+  width: 90%;
+}

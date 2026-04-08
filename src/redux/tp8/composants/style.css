@@ -1,0 +1,63 @@
+.navbar {
+  background-color: #fefefe !important ;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: larger;
+  font-weight: bold;
+}
+
+.nav-links :hover {
+  color: #df0808 !important ;
+}
+.img {
+  width: 42px;
+  height: 48px;
+}
+/*  */
+.home-container {
+  text-align: center;
+  margin-top: 48px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-container h2 {
+  font-size: 2rem;
+  margin-bottom: 50px;
+  color: #1a1a1a;
+}
+
+.home-container img {
+  max-width: 47%;
+  max-height: 21rem;
+  border-radius: 10px;
+}
+/*  */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;     
+  gap: 10px;
+}
+
+.button {
+  flex: 1 1 100px;      
+  min-width: 100px; 
+}
+.radio{
+  display: flex;
+  justify-content: center;
+  gap:1%
+}
+.custom-modal .modal-content {
+  background-color: #000920f7 !important;
+  color: #fff;
+}

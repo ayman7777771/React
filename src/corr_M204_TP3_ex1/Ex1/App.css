@@ -1,0 +1,19 @@
+.boite {
+  text-align: center;
+  width: 233px;
+  padding: 5px;
+  border: 1px solid gray;
+  margin: 5px 4px;
+}
+.boite img {
+  width: 92%;
+}
+.cc {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.btn {
+  display: flex;
+  justify-content: center;
+}

@@ -1,0 +1,10 @@
+.crd{
+    border: solid black 2px;
+}
+.img{
+    width: 50px;
+    height: 100px;
+}
+.nom{
+    font-weight: bolder;
+}
